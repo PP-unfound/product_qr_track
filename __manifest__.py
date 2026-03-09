@@ -13,7 +13,9 @@
         "views/product_qr_visit_views.xml",
         "reports/product_qr_report.xml",
     ],
+    
     "images": ["static/description/icon.png"],
+
     "license": "OPL-1",
     "application": True,
     "installable": True,
